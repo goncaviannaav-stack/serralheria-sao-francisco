@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Serralheria São Francisco | Dashboard</title>
+    
+    <!-- SEO Meta Tags -->
+    <meta name="description" content="Serralheria São Francisco - Serviços de serralheria e solda em geral. Fabricação de portões, grades, reboques e estruturas em Aracruz - ES.">
+    <meta name="keywords" content="serralheria, solda, portões, grades, estruturas metálicas, Aracruz, ES">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome (Icons) -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <div class="dashboard-container">
+        
+        <!-- Sidebar Navigation -->
+        <nav class="sidebar" id="sidebar">
+            <div class="sidebar-header">
+                <div class="logo-icon">
+                    <img src="assets/logo.png" alt="Logo" class="sidebar-logo">
+                </div>
+                <h2 class="brand">S. São<br>Francisco</h2>
+            </div>
+            <ul class="nav-links">
+                <li><a href="#" class="active" data-tab="home"><i class="fa-solid fa-chart-pie"></i> Painel Geral</a></li>
+                <li><a href="#" data-tab="services"><i class="fa-solid fa-hammer"></i> Nossos Serviços</a></li>
+                <li><a href="#" data-tab="gallery"><i class="fa-solid fa-images"></i> Trabalhos Recentes</a></li>
+                <li><a href="#" data-tab="contact"><i class="fa-solid fa-address-book"></i> Contato & Localização</a></li>
+            </ul>
+            <div class="sidebar-footer">
+                <p>Proprietário: <br><strong>Júlio César</strong></p>
+                <a href="https://wa.me/5527996646829" target="_blank" class="btn-whatsapp-small">
+                    <i class="fa-brands fa-whatsapp"></i> WhatsApp
+                </a>
+            </div>
+        </nav>
+
+        <!-- Main Content Area -->
+        <main class="main-content">
+            
+            <!-- Topbar -->
+            <header class="topbar">
+                <button id="sidebar-toggle" class="sidebar-toggle"><i class="fa-solid fa-bars"></i></button>
+                <div class="topbar-info">
+                    <span><i class="fa-solid fa-location-dot"></i> Santa Cruz, Aracruz - ES</span>
+                    <span><i class="fa-solid fa-phone"></i> (27) 99664-6829 / (27) 99631-6645</span>
+                </div>
+            </header>
+
+            <!-- Views / Tabs -->
+            <div class="views-container">
+                
+                <!-- TAB 1: Home / Painel Geral -->
+                <section id="home" class="tab-content active">
+                    <div class="hero-section">
+                        <div class="hero-text">
+                            <h1>Serralheria <span class="highlight">São Francisco</span></h1>
+                            <p>Qualidade, segurança e durabilidade em estruturas metálicas. Especialistas em solda e fabricação sob medida para o seu projeto.</p>
+                            <div class="hero-actions">
+                                <a href="https://wa.me/5527996646829" target="_blank" class="btn-primary">Solicite um Orçamento</a>
+                                <button class="btn-secondary" onclick="switchTab('services')">Ver Serviços</button>
+                            </div>
+                        </div>
+                        <div class="hero-stats">
+                            <div class="stat-card">
+                                <i class="fa-solid fa-check-circle"></i>
+                                <h3>Alta Qualidade</h3>
+                                <p>Materiais de primeira</p>
+                            </div>
+                            <div class="stat-card">
+                                <i class="fa-solid fa-ruler-combined"></i>
+                                <h3>Sob Medida</h3>
+                                <p>Projetos exclusivos</p>
+                            </div>
+                            <div class="stat-card">
+                                <i class="fa-solid fa-shield-halved"></i>
+                                <h3>Segurança</h3>
+                                <p>Estruturas reforçadas</p>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- TAB 2: Serviços -->
+                <section id="services" class="tab-content">
+                    <div class="section-header">
+                        <h2>Nossos Serviços</h2>
+                        <p>Fabricação e manutenção com acabamento profissional.</p>
+                    </div>
+                    <div class="services-grid">
+                        <div class="service-card">
+                            <div class="service-icon"><i class="fa-solid fa-door-closed"></i></div>
+                            <h3>Portões & Grades</h3>
+                            <p>Fabricação de portões deslizantes, basculantes e grades de proteção para residências e empresas.</p>
+                        </div>
+                        <div class="service-card">
+                            <div class="service-icon"><i class="fa-solid fa-warehouse"></i></div>
+                            <h3>Galpões & Estruturas</h3>
+                            <p>Montagem de estruturas metálicas robustas para galpões, coberturas e telhados.</p>
+                        </div>
+                        <div class="service-card">
+                            <div class="service-icon"><i class="fa-solid fa-truck-ramp-box"></i></div>
+                            <h3>Reboques & Carrinhos</h3>
+                            <p>Projetos personalizados de reboques agrícolas, rodoviários e carrinhos industriais.</p>
+                        </div>
+                        <div class="service-card">
+                            <div class="service-icon"><i class="fa-solid fa-fire"></i></div>
+                            <h3>Solda em Geral</h3>
+                            <p>Serviços de solda profissional para reparos, manutenção preventiva e montagens.</p>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- TAB 3: Galeria -->
+                <section id="gallery" class="tab-content">
+                    <div class="section-header">
+                        <h2>Trabalhos Recentes</h2>
+                        <p>Confira nossa propaganda e exemplos de qualidade.</p>
+                    </div>
+                    <div class="gallery-container">
+                        <div class="gallery-grid" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 1.5rem;">
+                            <div class="gallery-featured">
+                                <img src="assets/servico1.png" alt="Serviço 1" class="featured-image" onerror="this.src='https://placehold.co/400x300/334155/c00000?text=Trabalho+1'">
+                            </div>
+                            <div class="gallery-featured">
+                                <img src="assets/servico2.png" alt="Serviço 2" class="featured-image" onerror="this.src='https://placehold.co/400x300/334155/c00000?text=Trabalho+2'">
+                            </div>
+                            <div class="gallery-featured">
+                                <img src="assets/servico3.png" alt="Serviço 3" class="featured-image" onerror="this.src='https://placehold.co/400x300/334155/c00000?text=Trabalho+3'">
+                            </div>
+                            <div class="gallery-featured">
+                                <img src="assets/servico4.png" alt="Serviço 4" class="featured-image" onerror="this.src='https://placehold.co/400x300/334155/c00000?text=Trabalho+4'">
+                            </div>
+                            <div class="gallery-featured">
+                                <img src="assets/servico5.png" alt="Serviço 5" class="featured-image" onerror="this.src='https://placehold.co/400x300/334155/c00000?text=Trabalho+5'">
+                            </div>
+                            <div class="gallery-featured">
+                                <img src="assets/servico6.png" alt="Serviço 6" class="featured-image" onerror="this.src='https://placehold.co/400x300/334155/c00000?text=Trabalho+6'">
+                            </div>
+                            <div class="gallery-featured">
+                                <img src="assets/servico7.png" alt="Serviço 7" class="featured-image" onerror="this.src='https://placehold.co/400x300/334155/c00000?text=Trabalho+7'">
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- TAB 4: Contato -->
+                <section id="contact" class="tab-content">
+                    <div class="section-header">
+                        <h2>Contato & Localização</h2>
+                        <p>Fale com o proprietário Júlio César e faça seu orçamento sem compromisso.</p>
+                    </div>
+                    
+                    <div class="contact-grid">
+                        <div class="contact-info-card">
+                            <i class="fa-solid fa-location-dot contact-icon"></i>
+                            <h3>Nosso Endereço</h3>
+                            <p>No final da Rua Inglaterra</p>
+                            <p>Santa Cruz, Aracruz - ES</p>
+                        </div>
+                        
+                        <div class="contact-info-card">
+                            <i class="fa-brands fa-whatsapp contact-icon"></i>
+                            <h3>Telefones / WhatsApp</h3>
+                            <p><a href="https://wa.me/5527996646829">(27) 99664-6829</a></p>
+                            <p><a href="https://wa.me/5527996316645">(27) 99631-6645</a></p>
+                        </div>
+                        
+                        <div class="contact-info-card">
+                            <i class="fa-solid fa-clock contact-icon"></i>
+                            <h3>Horário de Funcionamento</h3>
+                            <p>Segunda a Sexta: 08h - 18h</p>
+                            <p>Sábado: 08h - 12h</p>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-cta">
+                        <h3>Pronto para iniciar seu projeto?</h3>
+                        <a href="https://wa.me/5527996646829" target="_blank" class="btn-whatsapp-large">
+                            <i class="fa-brands fa-whatsapp"></i> Chamar no WhatsApp agora
+                        </a>
+                    </div>
+                </section>
+
+            </div>
+        </main>
+    </div>
+
+    <!-- Custom Scripts -->
+    <script src="script.js"></script>
+</body>
+</html>
